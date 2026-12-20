@@ -1,22 +1,157 @@
 {
-  "lastUpdated": "2026-12-20T20:45:32.531761Z",
+  "lastUpdated": "2026-12-20T23:53:18.407245Z",
   "bundles": [
     {
-      "id": 6697,
-      "name": "USDT/XRP Bundle",
-      "profit": "+11.8%",
+      "id": 7618,
+      "name": "USDT/ADA Bundle",
+      "profit": "+25.8%",
+      "duration": "22h",
+      "risk": "Medium",
+      "assets": [
+        {
+          "name": "USDT",
+          "percentage": 22,
+          "color": "#26a17b"
+        },
+        {
+          "name": "ADA",
+          "percentage": 46,
+          "color": "#0033ad"
+        },
+        {
+          "name": "DOT",
+          "percentage": 32,
+          "color": "#5d78ff"
+        }
+      ],
+      "currentInvested": 8.35,
+      "timeRemaining": 718,
+      "generatedAt": "2026-12-20T23:53:18.407164Z"
+    },
+    {
+      "id": 1477,
+      "name": "SHIB/DOT Bundle",
+      "profit": "+16.9%",
+      "duration": "12h",
+      "risk": "High",
+      "assets": [
+        {
+          "name": "SHIB",
+          "percentage": 35,
+          "color": "#ffc000"
+        },
+        {
+          "name": "DOT",
+          "percentage": 27,
+          "color": "#5d78ff"
+        },
+        {
+          "name": "BNB",
+          "percentage": 38,
+          "color": "#f3ba2f"
+        }
+      ],
+      "currentInvested": 3.61,
+      "timeRemaining": 384,
+      "generatedAt": "2026-12-20T23:53:18.407203Z"
+    },
+    {
+      "id": 6889,
+      "name": "ETH/BTC Bundle",
+      "profit": "+11.9%",
       "duration": "13h",
       "risk": "High",
       "assets": [
         {
+          "name": "ETH",
+          "percentage": 29,
+          "color": "#627eea"
+        },
+        {
+          "name": "BTC",
+          "percentage": 34,
+          "color": "#f7931a"
+        },
+        {
+          "name": "SOL",
+          "percentage": 37,
+          "color": "#00d395"
+        }
+      ],
+      "currentInvested": 0.8,
+      "timeRemaining": 95,
+      "generatedAt": "2026-12-20T23:53:18.407215Z"
+    },
+    {
+      "id": 3894,
+      "name": "SOL/USDT Bundle",
+      "profit": "+22.1%",
+      "duration": "16h",
+      "risk": "Medium",
+      "assets": [
+        {
+          "name": "SOL",
+          "percentage": 38,
+          "color": "#00d395"
+        },
+        {
           "name": "USDT",
-          "percentage": 36,
+          "percentage": 41,
           "color": "#26a17b"
         },
         {
+          "name": "BNB",
+          "percentage": 21,
+          "color": "#f3ba2f"
+        }
+      ],
+      "currentInvested": 10.48,
+      "timeRemaining": 1004,
+      "generatedAt": "2026-12-20T23:53:18.407226Z"
+    },
+    {
+      "id": 5744,
+      "name": "DOT/SOL Bundle",
+      "profit": "+12.6%",
+      "duration": "4h",
+      "risk": "Medium",
+      "assets": [
+        {
+          "name": "DOT",
+          "percentage": 16,
+          "color": "#5d78ff"
+        },
+        {
+          "name": "SOL",
+          "percentage": 41,
+          "color": "#00d395"
+        },
+        {
           "name": "XRP",
-          "percentage": 42,
+          "percentage": 43,
           "color": "#23292f"
+        }
+      ],
+      "currentInvested": 8.1,
+      "timeRemaining": 965,
+      "generatedAt": "2026-12-20T23:53:18.407235Z"
+    },
+    {
+      "id": 9101,
+      "name": "USDT/SOL Bundle",
+      "profit": "+12.3%",
+      "duration": "4h",
+      "risk": "High",
+      "assets": [
+        {
+          "name": "USDT",
+          "percentage": 28,
+          "color": "#26a17b"
+        },
+        {
+          "name": "SOL",
+          "percentage": 50,
+          "color": "#00d395"
         },
         {
           "name": "DOT",
@@ -24,144 +159,9 @@
           "color": "#5d78ff"
         }
       ],
-      "currentInvested": 7.77,
-      "timeRemaining": 1707,
-      "generatedAt": "2026-12-20T20:45:32.531662Z"
-    },
-    {
-      "id": 3818,
-      "name": "XRP/DOGE Bundle",
-      "profit": "+8.1%",
-      "duration": "16h",
-      "risk": "High",
-      "assets": [
-        {
-          "name": "XRP",
-          "percentage": 24,
-          "color": "#23292f"
-        },
-        {
-          "name": "DOGE",
-          "percentage": 26,
-          "color": "#d07c16"
-        },
-        {
-          "name": "BNB",
-          "percentage": 50,
-          "color": "#f3ba2f"
-        }
-      ],
-      "currentInvested": 11.17,
-      "timeRemaining": 835,
-      "generatedAt": "2026-12-20T20:45:32.531688Z"
-    },
-    {
-      "id": 7570,
-      "name": "SOL/BTC Bundle",
-      "profit": "+12.7%",
-      "duration": "1h",
-      "risk": "High",
-      "assets": [
-        {
-          "name": "SOL",
-          "percentage": 33,
-          "color": "#00d395"
-        },
-        {
-          "name": "BTC",
-          "percentage": 43,
-          "color": "#f7931a"
-        },
-        {
-          "name": "DOGE",
-          "percentage": 24,
-          "color": "#d07c16"
-        }
-      ],
-      "currentInvested": 6.81,
-      "timeRemaining": 222,
-      "generatedAt": "2026-12-20T20:45:32.531707Z"
-    },
-    {
-      "id": 8580,
-      "name": "BNB/SOL Bundle",
-      "profit": "+22.8%",
-      "duration": "18h",
-      "risk": "Low",
-      "assets": [
-        {
-          "name": "BNB",
-          "percentage": 51,
-          "color": "#f3ba2f"
-        },
-        {
-          "name": "SOL",
-          "percentage": 17,
-          "color": "#00d395"
-        },
-        {
-          "name": "BTC",
-          "percentage": 32,
-          "color": "#f7931a"
-        }
-      ],
-      "currentInvested": 4.57,
-      "timeRemaining": 800,
-      "generatedAt": "2026-12-20T20:45:32.531726Z"
-    },
-    {
-      "id": 8719,
-      "name": "BNB/DOT Bundle",
-      "profit": "+18.3%",
-      "duration": "20h",
-      "risk": "High",
-      "assets": [
-        {
-          "name": "BNB",
-          "percentage": 28,
-          "color": "#f3ba2f"
-        },
-        {
-          "name": "DOT",
-          "percentage": 38,
-          "color": "#5d78ff"
-        },
-        {
-          "name": "ETH",
-          "percentage": 34,
-          "color": "#627eea"
-        }
-      ],
-      "currentInvested": 2.6,
-      "timeRemaining": 1103,
-      "generatedAt": "2026-12-20T20:45:32.531743Z"
-    },
-    {
-      "id": 6610,
-      "name": "BNB/BTC Bundle",
-      "profit": "+7.0%",
-      "duration": "7h",
-      "risk": "Medium",
-      "assets": [
-        {
-          "name": "BNB",
-          "percentage": 33,
-          "color": "#f3ba2f"
-        },
-        {
-          "name": "BTC",
-          "percentage": 17,
-          "color": "#f7931a"
-        },
-        {
-          "name": "SOL",
-          "percentage": 50,
-          "color": "#00d395"
-        }
-      ],
-      "currentInvested": 13.59,
-      "timeRemaining": 160,
-      "generatedAt": "2026-12-20T20:45:32.531759Z"
+      "currentInvested": 6.64,
+      "timeRemaining": 1504,
+      "generatedAt": "2026-12-20T23:53:18.407244Z"
     }
   ]
 }
