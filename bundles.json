@@ -1,39 +1,147 @@
 {
-  "lastUpdated": "2026-12-25T17:26:20.614949Z",
+  "lastUpdated": "2026-12-25T22:00:48.923185Z",
   "bundles": [
     {
-      "id": 3155,
-      "name": "SHIB/ADA Bundle",
-      "profit": "+5.7%",
-      "duration": "2h",
-      "risk": "High",
+      "id": 1542,
+      "name": "SOL/BNB Bundle",
+      "profit": "+18.5%",
+      "duration": "9h",
+      "risk": "Medium",
       "assets": [
         {
-          "name": "SHIB",
-          "percentage": 29,
-          "color": "#ffc000"
+          "name": "SOL",
+          "percentage": 26,
+          "color": "#00d395"
+        },
+        {
+          "name": "BNB",
+          "percentage": 36,
+          "color": "#f3ba2f"
         },
         {
           "name": "ADA",
-          "percentage": 18,
+          "percentage": 38,
           "color": "#0033ad"
+        }
+      ],
+      "currentInvested": 2.37,
+      "timeRemaining": 491,
+      "generatedAt": "2026-12-25T22:00:48.923102Z"
+    },
+    {
+      "id": 1173,
+      "name": "USDT/XRP Bundle",
+      "profit": "+8.0%",
+      "duration": "11h",
+      "risk": "Low",
+      "assets": [
+        {
+          "name": "USDT",
+          "percentage": 27,
+          "color": "#26a17b"
         },
         {
           "name": "XRP",
           "percentage": 53,
           "color": "#23292f"
+        },
+        {
+          "name": "BNB",
+          "percentage": 20,
+          "color": "#f3ba2f"
         }
       ],
-      "currentInvested": 8.33,
-      "timeRemaining": 1235,
-      "generatedAt": "2026-12-25T17:26:20.614864Z"
+      "currentInvested": 10.38,
+      "timeRemaining": 843,
+      "generatedAt": "2026-12-25T22:00:48.923124Z"
     },
     {
-      "id": 6673,
-      "name": "BNB/BTC Bundle",
-      "profit": "+13.1%",
-      "duration": "12h",
+      "id": 8568,
+      "name": "BNB/SHIB Bundle",
+      "profit": "+19.0%",
+      "duration": "3h",
       "risk": "Low",
+      "assets": [
+        {
+          "name": "BNB",
+          "percentage": 25,
+          "color": "#f3ba2f"
+        },
+        {
+          "name": "SHIB",
+          "percentage": 25,
+          "color": "#ffc000"
+        },
+        {
+          "name": "ETH",
+          "percentage": 50,
+          "color": "#627eea"
+        }
+      ],
+      "currentInvested": 11.26,
+      "timeRemaining": 1323,
+      "generatedAt": "2026-12-25T22:00:48.923139Z"
+    },
+    {
+      "id": 3961,
+      "name": "ETH/USDT Bundle",
+      "profit": "+17.4%",
+      "duration": "16h",
+      "risk": "Low",
+      "assets": [
+        {
+          "name": "ETH",
+          "percentage": 38,
+          "color": "#627eea"
+        },
+        {
+          "name": "USDT",
+          "percentage": 35,
+          "color": "#26a17b"
+        },
+        {
+          "name": "SHIB",
+          "percentage": 27,
+          "color": "#ffc000"
+        }
+      ],
+      "currentInvested": 1.09,
+      "timeRemaining": 1332,
+      "generatedAt": "2026-12-25T22:00:48.923155Z"
+    },
+    {
+      "id": 8502,
+      "name": "BNB/DOGE Bundle",
+      "profit": "+9.9%",
+      "duration": "8h",
+      "risk": "Medium",
+      "assets": [
+        {
+          "name": "BNB",
+          "percentage": 23,
+          "color": "#f3ba2f"
+        },
+        {
+          "name": "DOGE",
+          "percentage": 49,
+          "color": "#d07c16"
+        },
+        {
+          "name": "ETH",
+          "percentage": 28,
+          "color": "#627eea"
+        }
+      ],
+      "currentInvested": 4.03,
+      "timeRemaining": 856,
+      "generatedAt": "2026-12-25T22:00:48.923170Z"
+    },
+    {
+      "id": 5190,
+      "name": "BNB/SOL Bundle",
+      "profit": "+12.4%",
+      "duration": "17h",
+      "risk": "High",
       "assets": [
         {
           "name": "BNB",
@@ -41,127 +149,19 @@
           "color": "#f3ba2f"
         },
         {
-          "name": "BTC",
-          "percentage": 28,
-          "color": "#f7931a"
-        },
-        {
-          "name": "USDT",
-          "percentage": 50,
-          "color": "#26a17b"
-        }
-      ],
-      "currentInvested": 7.74,
-      "timeRemaining": 132,
-      "generatedAt": "2026-12-25T17:26:20.614885Z"
-    },
-    {
-      "id": 3581,
-      "name": "BTC/ETH Bundle",
-      "profit": "+17.0%",
-      "duration": "16h",
-      "risk": "High",
-      "assets": [
-        {
-          "name": "BTC",
-          "percentage": 19,
-          "color": "#f7931a"
-        },
-        {
-          "name": "ETH",
-          "percentage": 34,
-          "color": "#627eea"
-        },
-        {
           "name": "SOL",
-          "percentage": 47,
-          "color": "#00d395"
-        }
-      ],
-      "currentInvested": 3.33,
-      "timeRemaining": 1727,
-      "generatedAt": "2026-12-25T17:26:20.614899Z"
-    },
-    {
-      "id": 3960,
-      "name": "SOL/DOT Bundle",
-      "profit": "+22.6%",
-      "duration": "8h",
-      "risk": "High",
-      "assets": [
-        {
-          "name": "SOL",
-          "percentage": 33,
+          "percentage": 38,
           "color": "#00d395"
         },
         {
           "name": "DOT",
-          "percentage": 24,
-          "color": "#5d78ff"
-        },
-        {
-          "name": "USDT",
-          "percentage": 43,
-          "color": "#26a17b"
-        }
-      ],
-      "currentInvested": 7.51,
-      "timeRemaining": 711,
-      "generatedAt": "2026-12-25T17:26:20.614914Z"
-    },
-    {
-      "id": 5754,
-      "name": "XRP/SOL Bundle",
-      "profit": "+12.2%",
-      "duration": "16h",
-      "risk": "High",
-      "assets": [
-        {
-          "name": "XRP",
-          "percentage": 35,
-          "color": "#23292f"
-        },
-        {
-          "name": "SOL",
-          "percentage": 30,
-          "color": "#00d395"
-        },
-        {
-          "name": "DOT",
-          "percentage": 35,
+          "percentage": 40,
           "color": "#5d78ff"
         }
       ],
-      "currentInvested": 4.15,
-      "timeRemaining": 1743,
-      "generatedAt": "2026-12-25T17:26:20.614934Z"
-    },
-    {
-      "id": 2096,
-      "name": "XRP/SHIB Bundle",
-      "profit": "+17.1%",
-      "duration": "5h",
-      "risk": "High",
-      "assets": [
-        {
-          "name": "XRP",
-          "percentage": 39,
-          "color": "#23292f"
-        },
-        {
-          "name": "SHIB",
-          "percentage": 29,
-          "color": "#ffc000"
-        },
-        {
-          "name": "USDT",
-          "percentage": 32,
-          "color": "#26a17b"
-        }
-      ],
-      "currentInvested": 9.28,
-      "timeRemaining": 325,
-      "generatedAt": "2026-12-25T17:26:20.614948Z"
+      "currentInvested": 13.02,
+      "timeRemaining": 881,
+      "generatedAt": "2026-12-25T22:00:48.923184Z"
     }
   ]
 }
